@@ -8,7 +8,7 @@ from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_squared_error, r2_score
 
 # Load dataset
-data = pd.read_csv(r"C:\Users\Administrator\Downloads\streamlit ui\Advtertise streamlit\Advertising.csv")
+data = pd.read_csv("Advertising.csv")
 
 # Features and target
 X = data[["TV", "radio", "newspaper"]]

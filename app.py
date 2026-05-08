@@ -14,7 +14,7 @@ st.title("📈 Advertising Sales Prediction")
 st.write("Predict product sales using advertising budgets")
 
 # Load model
-with open(r"C:\Users\Administrator\Downloads\streamlit ui\advertising_model.pkl", "rb") as f:
+with open("advertising_model.pkl", "rb") as f:
     artifact = pickle.load(f)
 
 model = artifact["model"]
